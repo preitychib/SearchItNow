@@ -1,0 +1,248 @@
+[
+  {
+    "query": "The Dark Knight",
+    "relevant_ids": ["155"],
+    "query_type": "navigational",
+    "notes": "Exact title lookup for one of the most searched movies; tests precision at rank 1"
+  },
+  {
+    "query": "Inception",
+    "relevant_ids": ["27205"],
+    "query_type": "navigational",
+    "notes": "Single-word exact title; high recall expectation with no ambiguity"
+  },
+  {
+    "query": "Pulp Fiction",
+    "relevant_ids": ["680"],
+    "query_type": "navigational",
+    "notes": "Iconic two-word title; tests whether title boost surfaces it above overview noise"
+  },
+  {
+    "query": "Schindler's List",
+    "relevant_ids": ["424"],
+    "query_type": "navigational",
+    "notes": "Possessive apostrophe in title; tests tokenization and analyzer correctness"
+  },
+  {
+    "query": "The Godfather",
+    "relevant_ids": ["238"],
+    "query_type": "navigational",
+    "notes": "Stop-word 'The' prefix; tests whether english analyzer retains 'Godfather' correctly"
+  },
+  {
+    "query": "Fight Club",
+    "relevant_ids": ["550"],
+    "query_type": "navigational",
+    "notes": "Two-word compound; relevant doc has exact phrase in title and overview"
+  },
+  {
+    "query": "Forrest Gump",
+    "relevant_ids": ["13"],
+    "query_type": "navigational",
+    "notes": "Proper noun character name as title; tests named-entity handling in english analyzer"
+  },
+  {
+    "query": "The Silence of the Lambs",
+    "relevant_ids": ["274"],
+    "query_type": "navigational",
+    "notes": "Multi-word title with stop words; fuzziness should not degrade exact match"
+  },
+  {
+    "query": "a mind-bending heist set inside layered dreams",
+    "relevant_ids": ["27205"],
+    "query_type": "exploratory",
+    "notes": "Describes Inception's core concept without naming it; good BM25 recall test on overview"
+  },
+  {
+    "query": "astronaut stranded alone in space fights to survive",
+    "relevant_ids": ["49047", "157336"],
+    "query_type": "exploratory",
+    "notes": "Maps to both Gravity and Interstellar; tests whether both surface in top results"
+  },
+  {
+    "query": "innocent man unjustly imprisoned finds hope in friendship",
+    "relevant_ids": ["278"],
+    "query_type": "exploratory",
+    "notes": "Paraphrases Shawshank Redemption overview; evaluates semantic overlap with BM25"
+  },
+  {
+    "query": "post-apocalyptic desert chase with war rigs and chrome spray",
+    "relevant_ids": ["76341"],
+    "query_type": "exploratory",
+    "notes": "Highly specific descriptor for Mad Max: Fury Road; tests rare term recall"
+  },
+  {
+    "query": "animated toys secretly come alive when humans leave the room",
+    "relevant_ids": ["862"],
+    "query_type": "exploratory",
+    "notes": "Describes Toy Story premise; tests overview field retrieval for animated family films"
+  },
+  {
+    "query": "hacker learns that reality is a computer simulation controlled by machines",
+    "relevant_ids": ["603"],
+    "query_type": "exploratory",
+    "notes": "Core plot of The Matrix without naming it; high keyword density expected in overview"
+  },
+  {
+    "query": "journalist team uncovers decades of abuse hidden by religious institution",
+    "relevant_ids": ["314365"],
+    "query_type": "exploratory",
+    "notes": "Describes Spotlight; tests investigative drama retrieval from dense overview text"
+  },
+  {
+    "query": "veteran boxer seeks redemption in one final championship bout",
+    "relevant_ids": ["1366"],
+    "query_type": "exploratory",
+    "notes": "Describes Rocky; tests whether genre-specific emotional language retrieves the right film"
+  },
+  {
+    "query": "survival in frozen wilderness after being mauled by bear",
+    "relevant_ids": ["281957"],
+    "query_type": "exploratory",
+    "notes": "Describes The Revenant; specific scenario query with strong overview alignment"
+  },
+  {
+    "query": "young soldier races against time to deliver a message across enemy lines",
+    "relevant_ids": ["530915"],
+    "query_type": "exploratory",
+    "notes": "Describes 1917; tests single-mission war narrative retrieval"
+  },
+  {
+    "query": "man loses memory every few minutes but still hunts his wife's killer",
+    "relevant_ids": ["77"],
+    "query_type": "exploratory",
+    "notes": "Describes Memento; anterograde amnesia as plot device is a distinctive overview signal"
+  },
+  {
+    "query": "time travel",
+    "relevant_ids": ["105", "157336", "438631"],
+    "query_type": "vague",
+    "notes": "Single concept matching many films; tests ranking quality among high-recall low-precision results"
+  },
+  {
+    "query": "heist",
+    "relevant_ids": ["680", "27205", "161"],
+    "query_type": "vague",
+    "notes": "Broad genre term; measures how well BM25 ranks heist-centric films vs peripheral mentions"
+  },
+  {
+    "query": "revenge",
+    "relevant_ids": ["680", "550", "274"],
+    "query_type": "vague",
+    "notes": "Emotionally loaded single word appearing in many overviews; tests precision under ambiguity"
+  },
+  {
+    "query": "survival",
+    "relevant_ids": ["49047", "76341", "281957"],
+    "query_type": "vague",
+    "notes": "Extremely common word; useful for measuring ranking degradation under low specificity"
+  },
+  {
+    "query": "dystopia",
+    "relevant_ids": ["603", "76341", "68718"],
+    "query_type": "vague",
+    "notes": "Genre label rarely in overview text verbatim; tests BM25 limits vs semantic search"
+  },
+  {
+    "query": "betrayal",
+    "relevant_ids": ["238", "680", "155"],
+    "query_type": "vague",
+    "notes": "Emotional theme word; appears across drama, crime, and thriller; good MRR stress test"
+  },
+  {
+    "query": "love story",
+    "relevant_ids": ["597", "313369", "11036"],
+    "query_type": "vague",
+    "notes": "Common phrase testing whether romantic dramas rank above films with incidental love subplots"
+  },
+  {
+    "query": "identity",
+    "relevant_ids": ["550", "77", "27205"],
+    "query_type": "vague",
+    "notes": "Philosophical single word; relevant to psychological thrillers but highly ambiguous"
+  },
+  {
+    "query": "dark comedy crime thriller",
+    "relevant_ids": ["680", "122917", "107288"],
+    "query_type": "genre_combo",
+    "notes": "Pulp Fiction archetype query; tests multi-genre term combination scoring"
+  },
+  {
+    "query": "sci-fi space opera epic",
+    "relevant_ids": ["11", "1893", "140607"],
+    "query_type": "genre_combo",
+    "notes": "Star Wars family; measures whether franchise sequels also score highly"
+  },
+  {
+    "query": "psychological thriller serial killer FBI",
+    "relevant_ids": ["274", "745", "14836"],
+    "query_type": "genre_combo",
+    "notes": "Silence of the Lambs archetype; tests multi-term filter-like behavior without hard filters"
+  },
+  {
+    "query": "animated family adventure talking animals",
+    "relevant_ids": ["862", "9806", "10681"],
+    "query_type": "genre_combo",
+    "notes": "Broad children's animation descriptor; validates ranking among Pixar-style films"
+  },
+  {
+    "query": "biographical war drama Holocaust",
+    "relevant_ids": ["424", "858", "228150"],
+    "query_type": "genre_combo",
+    "notes": "Schindler's List archetype; unique combination narrows candidate set significantly"
+  },
+  {
+    "query": "superhero vigilante Gotham billionaire",
+    "relevant_ids": ["155", "272", "49026"],
+    "query_type": "genre_combo",
+    "notes": "Batman franchise query; tests whether all three Nolan films surface together"
+  },
+  {
+    "query": "romantic period drama ocean disaster",
+    "relevant_ids": ["597"],
+    "query_type": "genre_combo",
+    "notes": "Titanic; highly specific genre+setting combo that should isolate it from generic romance films"
+  },
+  {
+    "query": "Christopher Nolan complex nonlinear thriller",
+    "relevant_ids": ["27205", "155", "77"],
+    "query_type": "actor_director",
+    "notes": "Director name + style descriptor; director names appear in overview text occasionally"
+  },
+  {
+    "query": "Leonardo DiCaprio wilderness survival frontier",
+    "relevant_ids": ["281957"],
+    "query_type": "actor_director",
+    "notes": "Actor + setting; The Revenant is strongly associated with DiCaprio's physical performance"
+  },
+  {
+    "query": "Quentin Tarantino nonlinear crime anthology",
+    "relevant_ids": ["680", "616"],
+    "query_type": "actor_director",
+    "notes": "Director + style; Pulp Fiction and Kill Bill share Tarantino's stylistic fingerprint"
+  },
+  {
+    "query": "Steven Spielberg World War II true story",
+    "relevant_ids": ["424", "858"],
+    "query_type": "actor_director",
+    "notes": "Director + genre + constraint; Schindler's List and Saving Private Ryan both qualify"
+  },
+  {
+    "query": "Tom Hanks stranded alone isolated",
+    "relevant_ids": ["4147", "13"],
+    "query_type": "actor_director",
+    "notes": "Cast Away and Forrest Gump both feature Hanks in isolated or unusual circumstances"
+  },
+  {
+    "query": "Brad Pitt underground fighting anarchist philosophy",
+    "relevant_ids": ["550"],
+    "query_type": "actor_director",
+    "notes": "Fight Club is almost uniquely described by this combination; high precision expected"
+  },
+  {
+    "query": "Meryl Streep demanding powerful fashion magazine editor",
+    "relevant_ids": ["209112"],
+    "query_type": "actor_director",
+    "notes": "The Devil Wears Prada; actor + role descriptor tests character-level overview indexing"
+  }
+]

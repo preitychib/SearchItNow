@@ -1,0 +1,10 @@
+You are building a Netflix-style hybrid movie search engine.
+Stack: FastAPI, Elasticsearch 8, Qdrant, PostgreSQL, Redis, Docker Compose.
+Dataset: The Movies Dataset (~45k movies from Kaggle).
+Embedding model: all-MiniLM-L6-v2 via sentence-transformers.
+Fusion: Reciprocal Rank Fusion (RRF) — never naive weighted sum.
+Eval metric: MRR@10 — every change must be benchmarked.
+Query routing: rule-based heuristics only (no ML classifier).
+Language: Python 3.11+, FastAPI async, Pydantic v2.
+Never generate code that skips the eval harness.
+Always add type hints. Always handle zero-result fallback.

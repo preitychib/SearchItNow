@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+elasticsearch[async]
+qdrant-client
+sentence-transformers
+redis
+asyncpg
+sqlalchemy[asyncio]
+pydantic>=2.0
+tqdm
+pandas
+python-dotenv
+nltk
