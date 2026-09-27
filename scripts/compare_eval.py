@@ -49,7 +49,7 @@ async def _vec_adapter(query: str) -> List[str]:
 
 
 async def _hybrid_adapter(query: str) -> List[str]:
-    results, _ = await hybrid_search(query=query, page=1, size=10)
+    results, _, _ = await hybrid_search(query=query, page=1, size=10)
     return [r.id for r in results]
 
 

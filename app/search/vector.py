@@ -51,16 +51,16 @@ async def vector_search(
     # Calculate offset for pagination
     offset = (page - 1) * size
 
-    # Search Qdrant collection
-    # Qdrant's search method supports limit and offset for pagination
+    # Search Qdrant collection (qdrant-client >=1.18 uses query_points)
     try:
-        search_results = await client.search(
+        response = await client.query_points(
             collection_name="movies",
-            query_vector=query_vector,
+            query=query_vector,
             limit=size,
             offset=offset,
-            with_payload=True
+            with_payload=True,
         )
+        search_results = response.points
     except Exception as e:
         print(f"Qdrant search failed: {e}")
         await client.close()
@@ -111,21 +111,21 @@ async def get_similar_movies(movie_id: str, size: int = 10) -> List[SearchResult
 
     # 1. Fetch movie's vector from Qdrant by movie_id payload filter
     try:
-        source_movie_points = await client.retrieve(
+        source_movie_points, _ = await client.scroll(
             collection_name="movies",
-            ids=[], # Retrieve all points and filter by payload, or use search with filter
-            query_filter=Filter(must=[FieldCondition(key="movie_id", match=MatchValue(value=movie_id))]),
+            scroll_filter=Filter(
+                must=[FieldCondition(key="movie_id", match=MatchValue(value=movie_id))]
+            ),
+            limit=1,
             with_vectors=True,
             with_payload=True,
-            limit=1
         )
 
         if not source_movie_points:
             await client.close()
-            return [] # Movie not found
+            return []  # Movie not found
 
         source_vector = source_movie_points[0].vector
-        source_point_id = source_movie_points[0].id
 
     except Exception as e:
         print(f"Error fetching source movie vector for {movie_id}: {e}")
@@ -133,13 +133,16 @@ async def get_similar_movies(movie_id: str, size: int = 10) -> List[SearchResult
         return []
 
     # 2. Use that vector for nearest neighbor search (exclude source doc)
-    search_results = await client.search(
+    response = await client.query_points(
         collection_name="movies",
-        query_vector=source_vector,
-        limit=size + 1, # Fetch one extra to exclude the source itself
-        query_filter=Filter(must_not=[FieldCondition(key="movie_id", match=MatchValue(value=movie_id))]),
-        with_payload=True
+        query=source_vector,
+        limit=size + 1,  # Fetch one extra to exclude the source itself
+        query_filter=Filter(
+            must_not=[FieldCondition(key="movie_id", match=MatchValue(value=movie_id))]
+        ),
+        with_payload=True,
     )
+    search_results = response.points
 
     results = []
     for hit in search_results:

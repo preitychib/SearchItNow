@@ -47,6 +47,7 @@ docker-compose.override.yml
 # Project specific
 data/
 app/eval/results/
+spec/
 logs/
 .pytest_cache/
 .mypy_cache/
