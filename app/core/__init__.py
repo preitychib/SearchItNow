@@ -1,0 +1,1 @@
+"""Application core: database, Redis, lifespan."""

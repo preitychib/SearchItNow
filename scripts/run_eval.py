@@ -6,6 +6,7 @@ formatted table, saves the result to app/eval/results/, and
 optionally updates the baseline score in PHASES.md.
 """
 
+import argparse
 import asyncio
 import dataclasses
 import json
@@ -24,10 +25,15 @@ from rich import box
 # Allow running from project root without installing the package.
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from app.config import settings
+from app.eval.corpus_profile import (
+    CorpusProfile,
+    golden_path_for_profile,
+    index_limit_for_profile,
+    resolve_profile,
+)
 from app.eval.mrr import run_eval, EvalResult
 from app.search.bm25 import keyword_search
-
-GOLDEN_PATH = Path("app/eval/golden.json")
 RESULTS_DIR = Path("app/eval/results")
 PHASES_PATH = Path("PHASES.md")
 BASELINE_MARKER = "| 1 | Keyword BM25 |"
@@ -167,18 +173,35 @@ def _update_phases_baseline(mrr: float) -> None:
 # Entry point
 # ---------------------------------------------------------------------------
 
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run MRR@10 keyword eval.")
+    parser.add_argument(
+        "--corpus",
+        choices=["local_5k", "full"],
+        default=None,
+        help="Golden set / constraints (default: CORPUS_PROFILE env).",
+    )
+    return parser.parse_args()
+
+
 async def main() -> None:
+    args = _parse_args()
+    profile: CorpusProfile = resolve_profile(args.corpus, settings.corpus_profile)
+    golden_path = golden_path_for_profile(profile)
+
     console.print(Panel(
         "[bold cyan]Running MRR@10 evaluation — keyword BM25 mode[/bold cyan]\n"
-        f"Golden set: [dim]{GOLDEN_PATH}[/dim]",
+        f"Corpus: [bold]{profile}[/bold] | Golden: [dim]{golden_path}[/dim]",
         border_style="cyan",
     ))
 
     eval_result = await run_eval(
         search_fn=_search_adapter,
-        golden_path=str(GOLDEN_PATH),
+        golden_path=str(golden_path),
         mode="keyword",
         k=10,
+        corpus_profile=profile,
+        index_limit=index_limit_for_profile(profile),
     )
 
     _print_results_table(eval_result)

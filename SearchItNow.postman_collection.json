@@ -1,0 +1,628 @@
+{
+  "info": {
+    "_postman_id": "cd02ccfe-56cb-4b32-8f7a-0838c9aa896a",
+    "name": "SearchItNow",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42603999"
+  },
+  "item": [
+    {
+      "name": "Default search",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/search?q=The%20Dark%20Knight&size=5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "The%20Dark%20Knight"
+            },
+            {
+              "key": "size",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Default search-initial response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/search?q=The%20Dark%20Knight&size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "The%20Dark%20Knight"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:30:07 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "2940"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.0018393993377685547"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"results\": [\n        {\n            \"id\": \"11797\",\n            \"title\": \"Fright Night\",\n            \"score\": 0.01639344262295082,\n            \"overview\": \"Nobody believes teenager Charley Brewster (William Ragsdale) when he discovers that his suave new neighbor, Jerry Dandrige (Chris Sarandon), is a vampire. So when the bloodsucker starts stalking Charley, he turns to has-been actor Peter Vincent (Roddy McDowall), famed for portraying a ghoul hunter. Unfortunately for the would-be vampire slayers, Dandrige has set his sights on Charley's girlfriend (Amanda Bearse) in this clever spoof of the horror genre.\",\n            \"genres\": [\n                \"Horror\"\n            ],\n            \"year\": 1985,\n            \"explain_data\": {\n                \"rrf_score\": 0.01639344262295082,\n                \"source_scores\": {\n                    \"0\": {\n                        \"rank\": 1,\n                        \"original_score\": 14.138554,\n                        \"contribution\": 0.01639344262295082\n                    }\n                }\n            }\n        },\n        {\n            \"id\": \"10586\",\n            \"title\": \"The Ghost and the Darkness\",\n            \"score\": 0.016129032258064516,\n            \"overview\": \"Sir Robert Beaumont is behind schedule on a railroad in Africa. Enlisting noted engineer John Henry Patterson to right the ship, Beaumont expects results. Everything seems great until the crew discovers the mutilated corpse of the project's foreman, seemingly killed by a lion. After several more attacks, Patterson calls in famed hunter Charles Remington, who has finally met his match in the bloodthirsty lions.\",\n            \"genres\": [\n                \"Adventure\"\n            ],\n            \"year\": 1996,\n            \"explain_data\": {\n                \"rrf_score\": 0.016129032258064516,\n                \"source_scores\": {\n                    \"0\": {\n                        \"rank\": 2,\n                        \"original_score\": 12.403793,\n                        \"contribution\": 0.016129032258064516\n                    }\n                }\n            }\n        },\n        {\n            \"id\": \"766\",\n            \"title\": \"Army of Darkness\",\n            \"score\": 0.015873015873015872,\n            \"overview\": \"A man is accidentally transported to 1300 A.D., where he must battle an army of the dead and retrieve the Necronomicon so he can return home.\",\n            \"genres\": [\n                \"Fantasy\",\n                \"Horror\",\n                \"Comedy\"\n            ],\n            \"year\": 1992,\n            \"explain_data\": {\n                \"rrf_score\": 0.015873015873015872,\n                \"source_scores\": {\n                    \"0\": {\n                        \"rank\": 3,\n                        \"original_score\": 12.403793,\n                        \"contribution\": 0.015873015873015872\n                    }\n                }\n            }\n        },\n        {\n            \"id\": \"2666\",\n            \"title\": \"Dark City\",\n            \"score\": 0.015625,\n            \"overview\": \"A man struggles with memories of his past, including a wife he cannot remember, in a nightmarish world with no sun and run by beings with telekinetic powers who seek the souls of humans.\",\n            \"genres\": [\n                \"Mystery\",\n                \"Science Fiction\"\n            ],\n            \"year\": 1998,\n            \"explain_data\": {\n                \"rrf_score\": 0.015625,\n                \"source_scores\": {\n                    \"0\": {\n                        \"rank\": 4,\n                        \"original_score\": 12.403793,\n                        \"contribution\": 0.015625\n                    }\n                }\n            }\n        },\n        {\n            \"id\": \"11639\",\n            \"title\": \"The Dark Crystal\",\n            \"score\": 0.015384615384615385,\n            \"overview\": \"On another planet in the distant past, a Gelfling embarks on a quest to find the missing shard of a magical crystal and restore order to his world, before the grotesque race of Skeksis find and use the crystal for evil.\",\n            \"genres\": [\n                \"Fantasy\"\n            ],\n            \"year\": 1982,\n            \"explain_data\": {\n                \"rrf_score\": 0.015384615384615385,\n                \"source_scores\": {\n                    \"0\": {\n                        \"rank\": 5,\n                        \"original_score\": 12.403793,\n                        \"contribution\": 0.015384615384615385\n                    }\n                }\n            }\n        }\n    ],\n    \"total_hits\": 5,\n    \"query_time_ms\": 293.7390000006417,\n    \"mode_used\": \"hybrid\",\n    \"page\": 1,\n    \"size\": 5,\n    \"intent_detected\": \"exploratory\",\n    \"matched_rule\": \"rule_4:mood_word\",\n    \"reason_type\": \"cache_hit\",\n    \"cache_hit\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Search keyword based",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Search keyword based - inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/search?q=Inception&mode=keyword&size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Inception"
+                },
+                {
+                  "key": "mode",
+                  "value": "keyword"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:31:38 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "2295"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.20751571655273438"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"results\": [\n        {\n            \"id\": \"8447\",\n            \"title\": \"Angels and Insects\",\n            \"score\": 10.490556,\n            \"overview\": \"In Victorian England, wealthy patriarch Sir Harald Alabaster invites an impoverished biologist, William Adamson, into his home. There, William tries to continue his work, but is distracted by Alabaster's seductive daughter, Eugenia. William and Eugenia begin a torrid romance, but as the couple become closer, the young scientist begins to realize that dark, disturbing things are happening behind the closed doors of the Alabaster manor.\",\n            \"genres\": [\n                \"Drama\",\n                \"Romance\"\n            ],\n            \"year\": 1995,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"288173\",\n            \"title\": \"Hostile Intentions\",\n            \"score\": 10.490556,\n            \"overview\": \"A weekend of fun becomes a fight for survival when three American women land in a Mexican jail. After being sexually molested by the guards, they attempt to escape with the help of a fellow prisoner.\",\n            \"genres\": [\n                \"Thriller\",\n                \"Action\",\n                \"Drama\"\n            ],\n            \"year\": 1995,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"12723\",\n            \"title\": \"Inventing the Abbotts\",\n            \"score\": 10.490556,\n            \"overview\": \"In the 1950s, brothers Jacey and Doug Holt, who come from the poorer side of their sleepy Midwestern town, vie for the affections of the wealthy, lovely Abbott sisters. Lady-killer Jacey alternates between Eleanor and Alice, wanting simply to break the hearts of rich young women. But sensitive Doug has a real romance with Pamela, which Jacey and the Abbott patriarch, Lloyd, both frown upon.\",\n            \"genres\": [\n                \"Drama\",\n                \"Romance\"\n            ],\n            \"year\": 1997,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"796\",\n            \"title\": \"Cruel Intentions\",\n            \"score\": 10.490556,\n            \"overview\": \"Slaking a thirst for dangerous games, Kathryn challenges her stepbrother, Sebastian, to deflower their headmaster's daughter before the summer ends. If he succeeds, the prize is the chance to bed Kathryn. But if he loses, Kathryn will claim his most prized possession.\",\n            \"genres\": [\n                \"Drama\",\n                \"Romance\",\n                \"Thriller\"\n            ],\n            \"year\": 1999,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"32119\",\n            \"title\": \"The Boys of St. Vincent\",\n            \"score\": 8.784897,\n            \"overview\": \"The true story of boys being sexually abused at their orphanage ran by a religious community in Newfoundland.\",\n            \"genres\": [\n                \"Drama\"\n            ],\n            \"year\": 1992,\n            \"explain_data\": null\n        }\n    ],\n    \"total_hits\": 217,\n    \"query_time_ms\": 204.00708600209327,\n    \"mode_used\": \"keyword\",\n    \"page\": 1,\n    \"size\": 5,\n    \"intent_detected\": null,\n    \"matched_rule\": null,\n    \"reason_type\": \"normal\",\n    \"cache_hit\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "Vector Based Search",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Vector Based Search -inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/search?q=feel good&mode=vector&size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "feel good"
+                },
+                {
+                  "key": "mode",
+                  "value": "vector"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 21:10:08 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "1847"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.05105447769165039"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"results\": [\n        {\n            \"id\": \"19118\",\n            \"title\": \"Let It Ride\",\n            \"score\": 0.31438,\n            \"overview\": \"A gambler used to losing is having a very good day.\",\n            \"genres\": [\n                \"Comedy\"\n            ],\n            \"year\": 1989,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"31357\",\n            \"title\": \"Waiting to Exhale\",\n            \"score\": 0.2704384,\n            \"overview\": \"Cheated on, mistreated and stepped on, the women are holding their breath, waiting for the elusive \\\"good man\\\" to break a string of less-than-stellar lovers. Friends and confidants Vannah, Bernie, Glo and Robin talk it all out, determined to find a better way to breathe.\",\n            \"genres\": [\n                \"Comedy\",\n                \"Drama\",\n                \"Romance\"\n            ],\n            \"year\": 1995,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"10683\",\n            \"title\": \"Happiness\",\n            \"score\": 0.26796246,\n            \"overview\": \"The lives of many individuals connected by the desire for happiness, often from sources usually considered dark or evil.\",\n            \"genres\": [\n                \"Comedy\",\n                \"Drama\"\n            ],\n            \"year\": 1998,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"33245\",\n            \"title\": \"It's My Party\",\n            \"score\": 0.2518417,\n            \"overview\": \"A gathering of friends. A gift of love. A celebration of life.\",\n            \"genres\": [\n                \"Drama\"\n            ],\n            \"year\": 1996,\n            \"explain_data\": null\n        },\n        {\n            \"id\": \"12656\",\n            \"title\": \"Feeling Minnesota\",\n            \"score\": 0.2422563,\n            \"overview\": \"Sam Clayton's (Vincent D'Onofrio) marriage to ex-stripper Freddie (Cameron Diaz) comes about when she's strong-armed into the match by Red (Delroy Lindo), a club proprietor who once did her a favor. But Freddie falls in love with Jiaks (Keanu Reeves), Sam's brother, and the pair tries to escape the situation together. It isn't long before both Sam and Red catch up with them, resulting in threats against the two of them -- although tension also starts to build between Sam and Red.\",\n            \"genres\": [\n                \"Action\",\n                \"Comedy\",\n                \"Drama\",\n                \"Thriller\"\n            ],\n            \"year\": 1996,\n            \"explain_data\": null\n        }\n    ],\n    \"total_hits\": 4999,\n    \"query_time_ms\": 45.933047993457876,\n    \"mode_used\": \"vector\",\n    \"page\": 1,\n    \"size\": 5,\n    \"intent_detected\": null,\n    \"matched_rule\": null,\n    \"reason_type\": \"normal\",\n    \"cache_hit\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "Vector + debug",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Vector + debug inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/search?q=action&mode=keyword&genre=Action&year_from=2000&year_to=2010&debug=true&size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "action"
+                },
+                {
+                  "key": "mode",
+                  "value": "keyword"
+                },
+                {
+                  "key": "genre",
+                  "value": "Action"
+                },
+                {
+                  "key": "year_from",
+                  "value": "2000"
+                },
+                {
+                  "key": "year_to",
+                  "value": "2010"
+                },
+                {
+                  "key": "debug",
+                  "value": "true"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:35:45 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "187"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.07436609268188477"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"results\": [],\n    \"total_hits\": 0,\n    \"query_time_ms\": 71.82841299800202,\n    \"mode_used\": \"keyword\",\n    \"page\": 1,\n    \"size\": 5,\n    \"intent_detected\": null,\n    \"matched_rule\": null,\n    \"reason_type\": \"normal\",\n    \"cache_hit\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "autocomplete",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "autocomplete -inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/autocomplete?q=Dark&size=10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "autocomplete"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "Dark"
+                },
+                {
+                  "key": "size",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:37:51 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "28"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.019350051879882812"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    \"Dark City\",\n    \"Dark Command\"\n]"
+        }
+      ]
+    },
+    {
+      "name": "Similar movies",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Similar movies - inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/similar/155?size=5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "similar",
+                "155"
+              ],
+              "query": [
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:41:19 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "66"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "0.026522159576416016"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"detail\": \"Movie with ID 155 not found or has no similar movies.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Eval",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Eval-default- inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/eval/run",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "eval",
+                "run"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:42:22 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "11492"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "2.8336949348449707"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mrr_at_10\": 0.16422764227642275,\n    \"per_query_results\": [\n        {\n            \"query\": \"The Dark Knight\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11797\",\n                \"10586\",\n                \"766\",\n                \"2666\",\n                \"11639\",\n                \"10349\",\n                \"35119\",\n                \"40639\",\n                \"11879\",\n                \"16\"\n            ],\n            \"relevant_ids\": [\n                \"155\"\n            ],\n            \"latency_ms\": 61.327657000219915\n        },\n        {\n            \"query\": \"Inception\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"8447\",\n                \"288173\",\n                \"12723\",\n                \"796\",\n                \"32119\",\n                \"11087\",\n                \"26573\",\n                \"25944\",\n                \"11485\",\n                \"9493\"\n            ],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 62.54463899676921\n        },\n        {\n            \"query\": \"Pulp Fiction\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"680\",\n                \"8428\",\n                \"18451\",\n                \"9422\",\n                \"10117\",\n                \"15379\",\n                \"9593\",\n                \"12764\",\n                \"27352\",\n                \"25208\"\n            ],\n            \"relevant_ids\": [\n                \"680\"\n            ],\n            \"latency_ms\": 65.85094000183744\n        },\n        {\n            \"query\": \"Schindler's List\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"424\",\n                \"1834\",\n                \"12520\",\n                \"46063\",\n                \"3598\",\n                \"9361\",\n                \"638\",\n                \"41577\",\n                \"2157\",\n                \"28580\"\n            ],\n            \"relevant_ids\": [\n                \"424\"\n            ],\n            \"latency_ms\": 63.21588500577491\n        },\n        {\n            \"query\": \"The Godfather\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"238\",\n                \"240\",\n                \"242\",\n                \"9835\",\n                \"29887\",\n                \"400\",\n                \"13533\",\n                \"3587\",\n                \"17834\",\n                \"11224\"\n            ],\n            \"relevant_ids\": [\n                \"238\"\n            ],\n            \"latency_ms\": 67.65735200315248\n        },\n        {\n            \"query\": \"Fight Club\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"550\",\n                \"11797\",\n                \"14484\",\n                \"19848\",\n                \"2108\",\n                \"2148\",\n                \"39578\",\n                \"15196\",\n                \"18086\",\n                \"48287\"\n            ],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 71.21944100072142\n        },\n        {\n            \"query\": \"Forrest Gump\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"13\",\n                \"711\",\n                \"11532\",\n                \"25985\",\n                \"10525\",\n                \"18862\",\n                \"8428\",\n                \"10158\",\n                \"408\",\n                \"139058\"\n            ],\n            \"relevant_ids\": [\n                \"13\"\n            ],\n            \"latency_ms\": 57.75048700161278\n        },\n        {\n            \"query\": \"The Silence of the Lambs\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"274\",\n                \"44284\",\n                \"312\",\n                \"20721\",\n                \"9028\",\n                \"39473\",\n                \"27150\",\n                \"24206\",\n                \"16052\",\n                \"12519\"\n            ],\n            \"relevant_ids\": [\n                \"274\"\n            ],\n            \"latency_ms\": 76.43273400026374\n        },\n        {\n            \"query\": \"a mind-bending heist set inside layered dreams\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"79593\",\n                \"11088\",\n                \"303693\",\n                \"9008\",\n                \"46748\",\n                \"39503\",\n                \"10403\",\n                \"9909\",\n                \"55146\",\n                \"19214\"\n            ],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 108.20147400227142\n        },\n        {\n            \"query\": \"astronaut stranded alone in space fights to survive\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"1567\",\n                \"80713\",\n                \"9549\",\n                \"12616\",\n                \"17585\",\n                \"41843\",\n                \"2900\",\n                \"21538\",\n                \"11797\",\n                \"13766\"\n            ],\n            \"relevant_ids\": [\n                \"49047\",\n                \"157336\"\n            ],\n            \"latency_ms\": 92.19865699560614\n        },\n        {\n            \"query\": \"innocent man unjustly imprisoned finds hope in friendship\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"29185\",\n                \"16372\",\n                \"711\",\n                \"10436\",\n                \"249358\",\n                \"2762\",\n                \"9715\",\n                \"32054\",\n                \"15059\",\n                \"10354\"\n            ],\n            \"relevant_ids\": [\n                \"278\"\n            ],\n            \"latency_ms\": 95.22186899994267\n        },\n        {\n            \"query\": \"post-apocalyptic desert chase with war rigs and chrome spray\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"59232\",\n                \"28\",\n                \"19855\",\n                \"109614\",\n                \"2255\",\n                \"14328\",\n                \"24405\",\n                \"60951\",\n                \"123056\",\n                \"41730\"\n            ],\n            \"relevant_ids\": [\n                \"76341\"\n            ],\n            \"latency_ms\": 246.45823599712458\n        },\n        {\n            \"query\": \"animated toys secretly come alive when humans leave the room\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"31657\",\n                \"43103\",\n                \"11090\",\n                \"1576\",\n                \"7305\",\n                \"37244\",\n                \"30175\",\n                \"12233\",\n                \"1694\",\n                \"8469\"\n            ],\n            \"relevant_ids\": [\n                \"862\"\n            ],\n            \"latency_ms\": 74.5360270011588\n        },\n        {\n            \"query\": \"hacker learns that reality is a computer simulation controlled by machines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0.1,\n            \"first_relevant_rank\": 10,\n            \"retrieved_ids\": [\n                \"11525\",\n                \"10428\",\n                \"197537\",\n                \"2788\",\n                \"16295\",\n                \"57743\",\n                \"2134\",\n                \"9991\",\n                \"2135\",\n                \"603\"\n            ],\n            \"relevant_ids\": [\n                \"603\"\n            ],\n            \"latency_ms\": 59.126442996785045\n        },\n        {\n            \"query\": \"journalist team uncovers decades of abuse hidden by religious institution\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"12476\",\n                \"9405\",\n                \"14550\",\n                \"47869\",\n                \"12117\",\n                \"32119\",\n                \"11015\",\n                \"1808\",\n                \"11050\",\n                \"20468\"\n            ],\n            \"relevant_ids\": [\n                \"314365\"\n            ],\n            \"latency_ms\": 58.56584700086387\n        },\n        {\n            \"query\": \"veteran boxer seeks redemption in one final championship bout\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"278\",\n                \"10796\",\n                \"9532\",\n                \"8738\",\n                \"8130\",\n                \"9277\",\n                \"12230\",\n                \"2371\",\n                \"42196\",\n                \"11363\"\n            ],\n            \"relevant_ids\": [\n                \"1366\"\n            ],\n            \"latency_ms\": 56.857603005482815\n        },\n        {\n            \"query\": \"survival in frozen wilderness after being mauled by bear\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"10322\",\n                \"17585\",\n                \"41843\",\n                \"2383\",\n                \"46924\",\n                \"43566\",\n                \"17962\",\n                \"31924\",\n                \"19137\",\n                \"21299\"\n            ],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 64.4325809989823\n        },\n        {\n            \"query\": \"young soldier races against time to deliver a message across enemy lines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"8007\",\n                \"139405\",\n                \"9425\",\n                \"10207\",\n                \"29154\",\n                \"67067\",\n                \"9798\",\n                \"853\",\n                \"12484\",\n                \"23919\"\n            ],\n            \"relevant_ids\": [\n                \"530915\"\n            ],\n            \"latency_ms\": 66.01809299900196\n        },\n        {\n            \"query\": \"man loses memory every few minutes but still hunts his wife's killer\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"21719\",\n                \"415072\",\n                \"2749\",\n                \"32631\",\n                \"28176\",\n                \"11337\",\n                \"44465\",\n                \"49126\",\n                \"2045\",\n                \"39428\"\n            ],\n            \"relevant_ids\": [\n                \"77\"\n            ],\n            \"latency_ms\": 65.49904799612705\n        },\n        {\n            \"query\": \"time travel\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"438108\",\n                \"31465\",\n                \"42518\",\n                \"16305\",\n                \"10212\",\n                \"29056\",\n                \"2086\",\n                \"28732\",\n                \"40751\",\n                \"1645\"\n            ],\n            \"relevant_ids\": [\n                \"105\",\n                \"157336\",\n                \"438631\"\n            ],\n            \"latency_ms\": 78.77372599614318\n        },\n        {\n            \"query\": \"heist\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11088\",\n                \"20682\",\n                \"8348\",\n                \"10034\",\n                \"2155\",\n                \"11371\",\n                \"31640\",\n                \"8860\",\n                \"16958\",\n                \"100\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"27205\",\n                \"161\"\n            ],\n            \"latency_ms\": 59.98168099904433\n        },\n        {\n            \"query\": \"revenge\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"27197\",\n                \"580\",\n                \"14052\",\n                \"23919\",\n                \"9320\",\n                \"10212\",\n                \"29056\",\n                \"38718\",\n                \"11361\",\n                \"26956\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"550\",\n                \"274\"\n            ],\n            \"latency_ms\": 51.3107700026012\n        },\n        {\n            \"query\": \"survival\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"17585\",\n                \"41843\",\n                \"14033\",\n                \"46435\",\n                \"16180\",\n                \"668\",\n                \"10443\",\n                \"12158\",\n                \"166680\",\n                \"42033\"\n            ],\n            \"relevant_ids\": [\n                \"49047\",\n                \"76341\",\n                \"281957\"\n            ],\n            \"latency_ms\": 53.87615699874004\n        },\n        {\n            \"query\": \"dystopia\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"9659\",\n                \"9482\",\n                \"78\",\n                \"9886\"\n            ],\n            \"relevant_ids\": [\n                \"603\",\n                \"76341\",\n                \"68718\"\n            ],\n            \"latency_ms\": 50.121740001486614\n        },\n        {\n            \"query\": \"betrayal\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"31618\",\n                \"628\",\n                \"191874\",\n                \"29193\",\n                \"2604\",\n                \"11088\",\n                \"29946\",\n                \"11065\",\n                \"912\",\n                \"2140\"\n            ],\n            \"relevant_ids\": [\n                \"238\",\n                \"680\",\n                \"155\"\n            ],\n            \"latency_ms\": 51.88303400063887\n        },\n        {\n            \"query\": \"love story\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"9062\",\n                \"2307\",\n                \"116014\",\n                \"188870\",\n                \"862\",\n                \"981\",\n                \"2107\",\n                \"34584\",\n                \"122289\",\n                \"66194\"\n            ],\n            \"relevant_ids\": [\n                \"597\",\n                \"313369\",\n                \"11036\"\n            ],\n            \"latency_ms\": 52.19088600279065\n        },\n        {\n            \"query\": \"identity\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"49477\",\n                \"106129\",\n                \"226\",\n                \"2155\",\n                \"30202\",\n                \"2057\",\n                \"1727\",\n                \"32924\",\n                \"25155\",\n                \"9414\"\n            ],\n            \"relevant_ids\": [\n                \"550\",\n                \"77\",\n                \"27205\"\n            ],\n            \"latency_ms\": 57.62400299863657\n        },\n        {\n            \"query\": \"dark comedy crime thriller\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"37144\",\n                \"10354\",\n                \"48259\",\n                \"11562\",\n                \"75490\",\n                \"30352\",\n                \"10586\",\n                \"766\",\n                \"2666\",\n                \"11639\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"122917\",\n                \"107288\"\n            ],\n            \"latency_ms\": 53.47840099420864\n        },\n        {\n            \"query\": \"sci-fi space opera epic\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"20115\",\n                \"926\",\n                \"15855\",\n                \"10803\",\n                \"5709\",\n                \"2300\",\n                \"2157\",\n                \"1542\",\n                \"5551\",\n                \"30994\"\n            ],\n            \"relevant_ids\": [\n                \"11\",\n                \"1893\",\n                \"140607\"\n            ],\n            \"latency_ms\": 61.29618800332537\n        },\n        {\n            \"query\": \"psychological thriller serial killer FBI\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0.1,\n            \"first_relevant_rank\": 10,\n            \"retrieved_ids\": [\n                \"10692\",\n                \"41034\",\n                \"39930\",\n                \"10871\",\n                \"85247\",\n                \"10835\",\n                \"11592\",\n                \"40926\",\n                \"9717\",\n                \"274\"\n            ],\n            \"relevant_ids\": [\n                \"274\",\n                \"745\",\n                \"14836\"\n            ],\n            \"latency_ms\": 64.77162800001679\n        },\n        {\n            \"query\": \"animated family adventure talking animals\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11090\",\n                \"1694\",\n                \"8469\",\n                \"18111\",\n                \"49963\",\n                \"29251\",\n                \"47951\",\n                \"41841\",\n                \"11381\",\n                \"46929\"\n            ],\n            \"relevant_ids\": [\n                \"862\",\n                \"9806\",\n                \"10681\"\n            ],\n            \"latency_ms\": 52.92855099833105\n        },\n        {\n            \"query\": \"biographical war drama Holocaust\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"19855\",\n                \"11\",\n                \"26408\",\n                \"26949\",\n                \"59232\",\n                \"8974\",\n                \"42739\",\n                \"11398\",\n                \"15267\",\n                \"10142\"\n            ],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\",\n                \"228150\"\n            ],\n            \"latency_ms\": 63.16157500259578\n        },\n        {\n            \"query\": \"superhero vigilante Gotham billionaire\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"25445\",\n                \"33516\",\n                \"10297\",\n                \"268\",\n                \"414\",\n                \"25624\",\n                \"19200\",\n                \"44004\",\n                \"14373\",\n                \"9824\"\n            ],\n            \"relevant_ids\": [\n                \"155\",\n                \"272\",\n                \"49026\"\n            ],\n            \"latency_ms\": 53.161740994255524\n        },\n        {\n            \"query\": \"romantic period drama ocean disaster\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"2074\",\n                \"299\",\n                \"161\",\n                \"10971\",\n                \"38621\",\n                \"30943\",\n                \"77825\",\n                \"171982\",\n                \"35066\",\n                \"77074\"\n            ],\n            \"relevant_ids\": [\n                \"597\"\n            ],\n            \"latency_ms\": 64.46265300473897\n        },\n        {\n            \"query\": \"Christopher Nolan complex nonlinear thriller\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0.2,\n            \"first_relevant_rank\": 5,\n            \"retrieved_ids\": [\n                \"9267\",\n                \"27995\",\n                \"113271\",\n                \"27958\",\n                \"77\",\n                \"10935\",\n                \"16097\",\n                \"21430\",\n                \"37835\",\n                \"191874\"\n            ],\n            \"relevant_ids\": [\n                \"27205\",\n                \"155\",\n                \"77\"\n            ],\n            \"latency_ms\": 56.14411299757194\n        },\n        {\n            \"query\": \"Leonardo DiCaprio wilderness survival frontier\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"17585\",\n                \"41843\",\n                \"35115\",\n                \"24828\",\n                \"17642\",\n                \"14033\",\n                \"172\",\n                \"85247\",\n                \"10835\",\n                \"166680\"\n            ],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 68.6455369941541\n        },\n        {\n            \"query\": \"Quentin Tarantino nonlinear crime anthology\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"37144\",\n                \"10354\",\n                \"48259\",\n                \"11562\",\n                \"75490\",\n                \"30352\",\n                \"27256\",\n                \"46119\",\n                \"61752\",\n                \"339\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"616\"\n            ],\n            \"latency_ms\": 70.98006999876816\n        },\n        {\n            \"query\": \"Steven Spielberg World War II true story\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0.3333333333333333,\n            \"first_relevant_rank\": 3,\n            \"retrieved_ids\": [\n                \"8974\",\n                \"29911\",\n                \"424\",\n                \"5925\",\n                \"28176\",\n                \"16121\",\n                \"19855\",\n                \"10368\",\n                \"10364\",\n                \"37530\"\n            ],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\"\n            ],\n            \"latency_ms\": 71.01310999860289\n        },\n        {\n            \"query\": \"Tom Hanks stranded alone isolated\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"1567\",\n                \"80713\",\n                \"45325\",\n                \"46797\",\n                \"771\",\n                \"5769\",\n                \"11167\",\n                \"76891\",\n                \"32227\",\n                \"281\"\n            ],\n            \"relevant_ids\": [\n                \"4147\",\n                \"13\"\n            ],\n            \"latency_ms\": 57.097874996543396\n        },\n        {\n            \"query\": \"Brad Pitt underground fighting anarchist philosophy\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11902\",\n                \"11797\",\n                \"59939\",\n                \"51722\",\n                \"23655\",\n                \"18086\",\n                \"671\",\n                \"603\",\n                \"10466\",\n                \"28501\"\n            ],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 56.57703799806768\n        },\n        {\n            \"query\": \"Meryl Streep demanding powerful fashion magazine editor\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"3586\",\n                \"109478\",\n                \"66\",\n                \"12665\",\n                \"15764\",\n                \"11498\",\n                \"77936\",\n                \"5919\",\n                \"10131\",\n                \"41768\"\n            ],\n            \"relevant_ids\": [\n                \"209112\"\n            ],\n            \"latency_ms\": 57.60585400275886\n        }\n    ],\n    \"zero_result_count\": 0,\n    \"avg_latency_ms\": 68.78539863384681,\n    \"mode\": \"auto\",\n    \"timestamp\": \"2026-09-27T20:42:25.032412+00:00\"\n}"
+        },
+        {
+          "name": "Eval -keyword -initial",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/eval/run?mode=keyword",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "eval",
+                "run"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "keyword"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:43:57 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "11502"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "1.6271722316741943"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mrr_at_10\": 0.16422764227642275,\n    \"per_query_results\": [\n        {\n            \"query\": \"The Dark Knight\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11797\",\n                \"10586\",\n                \"766\",\n                \"2666\",\n                \"11639\",\n                \"10349\",\n                \"35119\",\n                \"40639\",\n                \"11879\",\n                \"16\"\n            ],\n            \"relevant_ids\": [\n                \"155\"\n            ],\n            \"latency_ms\": 37.15712600387633\n        },\n        {\n            \"query\": \"Inception\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"8447\",\n                \"288173\",\n                \"12723\",\n                \"796\",\n                \"32119\",\n                \"11087\",\n                \"26573\",\n                \"25944\",\n                \"11485\",\n                \"9493\"\n            ],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 29.9580050050281\n        },\n        {\n            \"query\": \"Pulp Fiction\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"680\",\n                \"8428\",\n                \"18451\",\n                \"9422\",\n                \"10117\",\n                \"15379\",\n                \"9593\",\n                \"12764\",\n                \"27352\",\n                \"25208\"\n            ],\n            \"relevant_ids\": [\n                \"680\"\n            ],\n            \"latency_ms\": 40.109857996867504\n        },\n        {\n            \"query\": \"Schindler's List\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"424\",\n                \"1834\",\n                \"12520\",\n                \"46063\",\n                \"3598\",\n                \"9361\",\n                \"638\",\n                \"41577\",\n                \"2157\",\n                \"28580\"\n            ],\n            \"relevant_ids\": [\n                \"424\"\n            ],\n            \"latency_ms\": 35.31325600488344\n        },\n        {\n            \"query\": \"The Godfather\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"238\",\n                \"240\",\n                \"242\",\n                \"9835\",\n                \"29887\",\n                \"400\",\n                \"13533\",\n                \"3587\",\n                \"17834\",\n                \"11224\"\n            ],\n            \"relevant_ids\": [\n                \"238\"\n            ],\n            \"latency_ms\": 27.902702997380402\n        },\n        {\n            \"query\": \"Fight Club\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"550\",\n                \"11797\",\n                \"14484\",\n                \"19848\",\n                \"2108\",\n                \"2148\",\n                \"39578\",\n                \"15196\",\n                \"18086\",\n                \"48287\"\n            ],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 27.74922799289925\n        },\n        {\n            \"query\": \"Forrest Gump\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"13\",\n                \"711\",\n                \"11532\",\n                \"25985\",\n                \"10525\",\n                \"18862\",\n                \"8428\",\n                \"10158\",\n                \"408\",\n                \"139058\"\n            ],\n            \"relevant_ids\": [\n                \"13\"\n            ],\n            \"latency_ms\": 26.454687998921145\n        },\n        {\n            \"query\": \"The Silence of the Lambs\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 1,\n            \"first_relevant_rank\": 1,\n            \"retrieved_ids\": [\n                \"274\",\n                \"44284\",\n                \"312\",\n                \"20721\",\n                \"9028\",\n                \"39473\",\n                \"27150\",\n                \"24206\",\n                \"16052\",\n                \"12519\"\n            ],\n            \"relevant_ids\": [\n                \"274\"\n            ],\n            \"latency_ms\": 36.6600350025692\n        },\n        {\n            \"query\": \"a mind-bending heist set inside layered dreams\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"79593\",\n                \"11088\",\n                \"303693\",\n                \"9008\",\n                \"46748\",\n                \"39503\",\n                \"10403\",\n                \"9909\",\n                \"55146\",\n                \"19214\"\n            ],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 28.401834002579562\n        },\n        {\n            \"query\": \"astronaut stranded alone in space fights to survive\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"1567\",\n                \"80713\",\n                \"9549\",\n                \"12616\",\n                \"17585\",\n                \"41843\",\n                \"2900\",\n                \"21538\",\n                \"11797\",\n                \"13766\"\n            ],\n            \"relevant_ids\": [\n                \"49047\",\n                \"157336\"\n            ],\n            \"latency_ms\": 41.34052099834662\n        },\n        {\n            \"query\": \"innocent man unjustly imprisoned finds hope in friendship\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"29185\",\n                \"16372\",\n                \"711\",\n                \"10436\",\n                \"249358\",\n                \"2762\",\n                \"9715\",\n                \"32054\",\n                \"15059\",\n                \"10354\"\n            ],\n            \"relevant_ids\": [\n                \"278\"\n            ],\n            \"latency_ms\": 56.30260200268822\n        },\n        {\n            \"query\": \"post-apocalyptic desert chase with war rigs and chrome spray\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"59232\",\n                \"28\",\n                \"19855\",\n                \"109614\",\n                \"2255\",\n                \"14328\",\n                \"24405\",\n                \"60951\",\n                \"123056\",\n                \"41730\"\n            ],\n            \"relevant_ids\": [\n                \"76341\"\n            ],\n            \"latency_ms\": 53.42836700583575\n        },\n        {\n            \"query\": \"animated toys secretly come alive when humans leave the room\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"31657\",\n                \"43103\",\n                \"11090\",\n                \"1576\",\n                \"7305\",\n                \"37244\",\n                \"30175\",\n                \"12233\",\n                \"1694\",\n                \"8469\"\n            ],\n            \"relevant_ids\": [\n                \"862\"\n            ],\n            \"latency_ms\": 51.484203002473805\n        },\n        {\n            \"query\": \"hacker learns that reality is a computer simulation controlled by machines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0.1,\n            \"first_relevant_rank\": 10,\n            \"retrieved_ids\": [\n                \"11525\",\n                \"10428\",\n                \"197537\",\n                \"2788\",\n                \"16295\",\n                \"57743\",\n                \"2134\",\n                \"9991\",\n                \"2135\",\n                \"603\"\n            ],\n            \"relevant_ids\": [\n                \"603\"\n            ],\n            \"latency_ms\": 39.48597099952167\n        },\n        {\n            \"query\": \"journalist team uncovers decades of abuse hidden by religious institution\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"12476\",\n                \"9405\",\n                \"14550\",\n                \"47869\",\n                \"12117\",\n                \"32119\",\n                \"11015\",\n                \"1808\",\n                \"11050\",\n                \"20468\"\n            ],\n            \"relevant_ids\": [\n                \"314365\"\n            ],\n            \"latency_ms\": 47.216211998602375\n        },\n        {\n            \"query\": \"veteran boxer seeks redemption in one final championship bout\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"278\",\n                \"10796\",\n                \"9532\",\n                \"8738\",\n                \"8130\",\n                \"9277\",\n                \"12230\",\n                \"2371\",\n                \"42196\",\n                \"11363\"\n            ],\n            \"relevant_ids\": [\n                \"1366\"\n            ],\n            \"latency_ms\": 54.3464660004247\n        },\n        {\n            \"query\": \"survival in frozen wilderness after being mauled by bear\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"10322\",\n                \"17585\",\n                \"41843\",\n                \"2383\",\n                \"46924\",\n                \"43566\",\n                \"17962\",\n                \"31924\",\n                \"19137\",\n                \"21299\"\n            ],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 39.8265839976375\n        },\n        {\n            \"query\": \"young soldier races against time to deliver a message across enemy lines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"8007\",\n                \"139405\",\n                \"9425\",\n                \"10207\",\n                \"29154\",\n                \"67067\",\n                \"9798\",\n                \"853\",\n                \"12484\",\n                \"23919\"\n            ],\n            \"relevant_ids\": [\n                \"530915\"\n            ],\n            \"latency_ms\": 48.279768001521006\n        },\n        {\n            \"query\": \"man loses memory every few minutes but still hunts his wife's killer\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"21719\",\n                \"415072\",\n                \"2749\",\n                \"32631\",\n                \"28176\",\n                \"11337\",\n                \"44465\",\n                \"49126\",\n                \"2045\",\n                \"39428\"\n            ],\n            \"relevant_ids\": [\n                \"77\"\n            ],\n            \"latency_ms\": 44.76292900653789\n        },\n        {\n            \"query\": \"time travel\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"438108\",\n                \"31465\",\n                \"42518\",\n                \"16305\",\n                \"10212\",\n                \"29056\",\n                \"2086\",\n                \"28732\",\n                \"40751\",\n                \"1645\"\n            ],\n            \"relevant_ids\": [\n                \"105\",\n                \"157336\",\n                \"438631\"\n            ],\n            \"latency_ms\": 45.75690899946494\n        },\n        {\n            \"query\": \"heist\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11088\",\n                \"20682\",\n                \"8348\",\n                \"10034\",\n                \"2155\",\n                \"11371\",\n                \"31640\",\n                \"8860\",\n                \"16958\",\n                \"100\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"27205\",\n                \"161\"\n            ],\n            \"latency_ms\": 37.93769000185421\n        },\n        {\n            \"query\": \"revenge\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"27197\",\n                \"580\",\n                \"14052\",\n                \"23919\",\n                \"9320\",\n                \"10212\",\n                \"29056\",\n                \"38718\",\n                \"11361\",\n                \"26956\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"550\",\n                \"274\"\n            ],\n            \"latency_ms\": 40.685806998226326\n        },\n        {\n            \"query\": \"survival\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"17585\",\n                \"41843\",\n                \"14033\",\n                \"46435\",\n                \"16180\",\n                \"668\",\n                \"10443\",\n                \"12158\",\n                \"166680\",\n                \"42033\"\n            ],\n            \"relevant_ids\": [\n                \"49047\",\n                \"76341\",\n                \"281957\"\n            ],\n            \"latency_ms\": 50.22011300025042\n        },\n        {\n            \"query\": \"dystopia\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"9659\",\n                \"9482\",\n                \"78\",\n                \"9886\"\n            ],\n            \"relevant_ids\": [\n                \"603\",\n                \"76341\",\n                \"68718\"\n            ],\n            \"latency_ms\": 38.94475500419503\n        },\n        {\n            \"query\": \"betrayal\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"31618\",\n                \"628\",\n                \"191874\",\n                \"29193\",\n                \"2604\",\n                \"11088\",\n                \"29946\",\n                \"11065\",\n                \"912\",\n                \"2140\"\n            ],\n            \"relevant_ids\": [\n                \"238\",\n                \"680\",\n                \"155\"\n            ],\n            \"latency_ms\": 36.84239400172373\n        },\n        {\n            \"query\": \"love story\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"9062\",\n                \"2307\",\n                \"116014\",\n                \"188870\",\n                \"862\",\n                \"981\",\n                \"2107\",\n                \"34584\",\n                \"122289\",\n                \"66194\"\n            ],\n            \"relevant_ids\": [\n                \"597\",\n                \"313369\",\n                \"11036\"\n            ],\n            \"latency_ms\": 29.012891005550046\n        },\n        {\n            \"query\": \"identity\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"49477\",\n                \"106129\",\n                \"226\",\n                \"2155\",\n                \"30202\",\n                \"2057\",\n                \"1727\",\n                \"32924\",\n                \"25155\",\n                \"9414\"\n            ],\n            \"relevant_ids\": [\n                \"550\",\n                \"77\",\n                \"27205\"\n            ],\n            \"latency_ms\": 34.61488600441953\n        },\n        {\n            \"query\": \"dark comedy crime thriller\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"37144\",\n                \"10354\",\n                \"48259\",\n                \"11562\",\n                \"75490\",\n                \"30352\",\n                \"10586\",\n                \"766\",\n                \"2666\",\n                \"11639\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"122917\",\n                \"107288\"\n            ],\n            \"latency_ms\": 38.794198000687174\n        },\n        {\n            \"query\": \"sci-fi space opera epic\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"20115\",\n                \"926\",\n                \"15855\",\n                \"10803\",\n                \"5709\",\n                \"2300\",\n                \"2157\",\n                \"1542\",\n                \"5551\",\n                \"30994\"\n            ],\n            \"relevant_ids\": [\n                \"11\",\n                \"1893\",\n                \"140607\"\n            ],\n            \"latency_ms\": 25.75454999896465\n        },\n        {\n            \"query\": \"psychological thriller serial killer FBI\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0.1,\n            \"first_relevant_rank\": 10,\n            \"retrieved_ids\": [\n                \"10692\",\n                \"41034\",\n                \"39930\",\n                \"10871\",\n                \"85247\",\n                \"10835\",\n                \"11592\",\n                \"40926\",\n                \"9717\",\n                \"274\"\n            ],\n            \"relevant_ids\": [\n                \"274\",\n                \"745\",\n                \"14836\"\n            ],\n            \"latency_ms\": 40.93751000618795\n        },\n        {\n            \"query\": \"animated family adventure talking animals\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11090\",\n                \"1694\",\n                \"8469\",\n                \"18111\",\n                \"49963\",\n                \"29251\",\n                \"47951\",\n                \"41841\",\n                \"11381\",\n                \"46929\"\n            ],\n            \"relevant_ids\": [\n                \"862\",\n                \"9806\",\n                \"10681\"\n            ],\n            \"latency_ms\": 44.55633500037948\n        },\n        {\n            \"query\": \"biographical war drama Holocaust\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"19855\",\n                \"11\",\n                \"26408\",\n                \"26949\",\n                \"59232\",\n                \"8974\",\n                \"42739\",\n                \"11398\",\n                \"15267\",\n                \"10142\"\n            ],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\",\n                \"228150\"\n            ],\n            \"latency_ms\": 50.80940399784595\n        },\n        {\n            \"query\": \"superhero vigilante Gotham billionaire\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"25445\",\n                \"33516\",\n                \"10297\",\n                \"268\",\n                \"414\",\n                \"25624\",\n                \"19200\",\n                \"44004\",\n                \"14373\",\n                \"9824\"\n            ],\n            \"relevant_ids\": [\n                \"155\",\n                \"272\",\n                \"49026\"\n            ],\n            \"latency_ms\": 70.38342099986039\n        },\n        {\n            \"query\": \"romantic period drama ocean disaster\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"2074\",\n                \"299\",\n                \"161\",\n                \"10971\",\n                \"38621\",\n                \"30943\",\n                \"77825\",\n                \"171982\",\n                \"35066\",\n                \"77074\"\n            ],\n            \"relevant_ids\": [\n                \"597\"\n            ],\n            \"latency_ms\": 31.673807003244292\n        },\n        {\n            \"query\": \"Christopher Nolan complex nonlinear thriller\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0.2,\n            \"first_relevant_rank\": 5,\n            \"retrieved_ids\": [\n                \"9267\",\n                \"27995\",\n                \"113271\",\n                \"27958\",\n                \"77\",\n                \"10935\",\n                \"16097\",\n                \"21430\",\n                \"37835\",\n                \"191874\"\n            ],\n            \"relevant_ids\": [\n                \"27205\",\n                \"155\",\n                \"77\"\n            ],\n            \"latency_ms\": 42.47340900474228\n        },\n        {\n            \"query\": \"Leonardo DiCaprio wilderness survival frontier\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"17585\",\n                \"41843\",\n                \"35115\",\n                \"24828\",\n                \"17642\",\n                \"14033\",\n                \"172\",\n                \"85247\",\n                \"10835\",\n                \"166680\"\n            ],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 37.264120001054835\n        },\n        {\n            \"query\": \"Quentin Tarantino nonlinear crime anthology\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"37144\",\n                \"10354\",\n                \"48259\",\n                \"11562\",\n                \"75490\",\n                \"30352\",\n                \"27256\",\n                \"46119\",\n                \"61752\",\n                \"339\"\n            ],\n            \"relevant_ids\": [\n                \"680\",\n                \"616\"\n            ],\n            \"latency_ms\": 33.98329399351496\n        },\n        {\n            \"query\": \"Steven Spielberg World War II true story\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0.3333333333333333,\n            \"first_relevant_rank\": 3,\n            \"retrieved_ids\": [\n                \"8974\",\n                \"29911\",\n                \"424\",\n                \"5925\",\n                \"28176\",\n                \"16121\",\n                \"19855\",\n                \"10368\",\n                \"10364\",\n                \"37530\"\n            ],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\"\n            ],\n            \"latency_ms\": 29.090018004353624\n        },\n        {\n            \"query\": \"Tom Hanks stranded alone isolated\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"1567\",\n                \"80713\",\n                \"45325\",\n                \"46797\",\n                \"771\",\n                \"5769\",\n                \"11167\",\n                \"76891\",\n                \"32227\",\n                \"281\"\n            ],\n            \"relevant_ids\": [\n                \"4147\",\n                \"13\"\n            ],\n            \"latency_ms\": 27.327878000505734\n        },\n        {\n            \"query\": \"Brad Pitt underground fighting anarchist philosophy\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"11902\",\n                \"11797\",\n                \"59939\",\n                \"51722\",\n                \"23655\",\n                \"18086\",\n                \"671\",\n                \"603\",\n                \"10466\",\n                \"28501\"\n            ],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 34.53272699698573\n        },\n        {\n            \"query\": \"Meryl Streep demanding powerful fashion magazine editor\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [\n                \"3586\",\n                \"109478\",\n                \"66\",\n                \"12665\",\n                \"15764\",\n                \"11498\",\n                \"77936\",\n                \"5919\",\n                \"10131\",\n                \"41768\"\n            ],\n            \"relevant_ids\": [\n                \"209112\"\n            ],\n            \"latency_ms\": 33.94435399968643\n        }\n    ],\n    \"zero_result_count\": 0,\n    \"avg_latency_ms\": 39.554166488836394,\n    \"mode\": \"keyword\",\n    \"timestamp\": \"2026-09-27T20:43:59.266771+00:00\"\n}"
+        },
+        {
+          "name": "Eval- vector inital",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8000/eval/run?mode=vector",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "eval",
+                "run"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "vector"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sun, 27 Sep 2026 20:44:39 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "8465"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "x-response-time",
+              "value": "1.679497480392456"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mrr_at_10\": 0,\n    \"per_query_results\": [\n        {\n            \"query\": \"The Dark Knight\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"155\"\n            ],\n            \"latency_ms\": 29.94941199722234\n        },\n        {\n            \"query\": \"Inception\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 46.02017499564681\n        },\n        {\n            \"query\": \"Pulp Fiction\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"680\"\n            ],\n            \"latency_ms\": 38.603560999035835\n        },\n        {\n            \"query\": \"Schindler's List\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"424\"\n            ],\n            \"latency_ms\": 43.42215200449573\n        },\n        {\n            \"query\": \"The Godfather\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"238\"\n            ],\n            \"latency_ms\": 40.859946006094106\n        },\n        {\n            \"query\": \"Fight Club\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 40.47128400270594\n        },\n        {\n            \"query\": \"Forrest Gump\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"13\"\n            ],\n            \"latency_ms\": 40.37536100076977\n        },\n        {\n            \"query\": \"The Silence of the Lambs\",\n            \"query_type\": \"navigational\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"274\"\n            ],\n            \"latency_ms\": 41.64019699965138\n        },\n        {\n            \"query\": \"a mind-bending heist set inside layered dreams\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"27205\"\n            ],\n            \"latency_ms\": 36.94565200567013\n        },\n        {\n            \"query\": \"astronaut stranded alone in space fights to survive\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"49047\",\n                \"157336\"\n            ],\n            \"latency_ms\": 39.30177200527396\n        },\n        {\n            \"query\": \"innocent man unjustly imprisoned finds hope in friendship\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"278\"\n            ],\n            \"latency_ms\": 51.95536600513151\n        },\n        {\n            \"query\": \"post-apocalyptic desert chase with war rigs and chrome spray\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"76341\"\n            ],\n            \"latency_ms\": 38.35234500002116\n        },\n        {\n            \"query\": \"animated toys secretly come alive when humans leave the room\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"862\"\n            ],\n            \"latency_ms\": 38.91848300554557\n        },\n        {\n            \"query\": \"hacker learns that reality is a computer simulation controlled by machines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"603\"\n            ],\n            \"latency_ms\": 37.24097299709683\n        },\n        {\n            \"query\": \"journalist team uncovers decades of abuse hidden by religious institution\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"314365\"\n            ],\n            \"latency_ms\": 39.03649099811446\n        },\n        {\n            \"query\": \"veteran boxer seeks redemption in one final championship bout\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"1366\"\n            ],\n            \"latency_ms\": 35.98399500333471\n        },\n        {\n            \"query\": \"survival in frozen wilderness after being mauled by bear\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 45.23525599506684\n        },\n        {\n            \"query\": \"young soldier races against time to deliver a message across enemy lines\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"530915\"\n            ],\n            \"latency_ms\": 50.31760800193297\n        },\n        {\n            \"query\": \"man loses memory every few minutes but still hunts his wife's killer\",\n            \"query_type\": \"exploratory\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"77\"\n            ],\n            \"latency_ms\": 41.86192699853564\n        },\n        {\n            \"query\": \"time travel\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"105\",\n                \"157336\",\n                \"438631\"\n            ],\n            \"latency_ms\": 40.26932299893815\n        },\n        {\n            \"query\": \"heist\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"680\",\n                \"27205\",\n                \"161\"\n            ],\n            \"latency_ms\": 40.05248100293102\n        },\n        {\n            \"query\": \"revenge\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"680\",\n                \"550\",\n                \"274\"\n            ],\n            \"latency_ms\": 38.00070099532604\n        },\n        {\n            \"query\": \"survival\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"49047\",\n                \"76341\",\n                \"281957\"\n            ],\n            \"latency_ms\": 52.52513900632039\n        },\n        {\n            \"query\": \"dystopia\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"603\",\n                \"76341\",\n                \"68718\"\n            ],\n            \"latency_ms\": 39.92947599908803\n        },\n        {\n            \"query\": \"betrayal\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"238\",\n                \"680\",\n                \"155\"\n            ],\n            \"latency_ms\": 37.24229500221554\n        },\n        {\n            \"query\": \"love story\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"597\",\n                \"313369\",\n                \"11036\"\n            ],\n            \"latency_ms\": 38.1836230008048\n        },\n        {\n            \"query\": \"identity\",\n            \"query_type\": \"vague\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"550\",\n                \"77\",\n                \"27205\"\n            ],\n            \"latency_ms\": 36.95914600393735\n        },\n        {\n            \"query\": \"dark comedy crime thriller\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"680\",\n                \"122917\",\n                \"107288\"\n            ],\n            \"latency_ms\": 39.524482999695465\n        },\n        {\n            \"query\": \"sci-fi space opera epic\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"11\",\n                \"1893\",\n                \"140607\"\n            ],\n            \"latency_ms\": 40.52142299769912\n        },\n        {\n            \"query\": \"psychological thriller serial killer FBI\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"274\",\n                \"745\",\n                \"14836\"\n            ],\n            \"latency_ms\": 38.731239998014644\n        },\n        {\n            \"query\": \"animated family adventure talking animals\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"862\",\n                \"9806\",\n                \"10681\"\n            ],\n            \"latency_ms\": 49.284125001577195\n        },\n        {\n            \"query\": \"biographical war drama Holocaust\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\",\n                \"228150\"\n            ],\n            \"latency_ms\": 39.421434004907496\n        },\n        {\n            \"query\": \"superhero vigilante Gotham billionaire\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"155\",\n                \"272\",\n                \"49026\"\n            ],\n            \"latency_ms\": 47.27580400503939\n        },\n        {\n            \"query\": \"romantic period drama ocean disaster\",\n            \"query_type\": \"genre_combo\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"597\"\n            ],\n            \"latency_ms\": 38.98493300221162\n        },\n        {\n            \"query\": \"Christopher Nolan complex nonlinear thriller\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"27205\",\n                \"155\",\n                \"77\"\n            ],\n            \"latency_ms\": 40.76176699891221\n        },\n        {\n            \"query\": \"Leonardo DiCaprio wilderness survival frontier\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"281957\"\n            ],\n            \"latency_ms\": 37.99939800228458\n        },\n        {\n            \"query\": \"Quentin Tarantino nonlinear crime anthology\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"680\",\n                \"616\"\n            ],\n            \"latency_ms\": 36.5659829985816\n        },\n        {\n            \"query\": \"Steven Spielberg World War II true story\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"424\",\n                \"858\"\n            ],\n            \"latency_ms\": 40.66297499957727\n        },\n        {\n            \"query\": \"Tom Hanks stranded alone isolated\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"4147\",\n                \"13\"\n            ],\n            \"latency_ms\": 36.640331003582105\n        },\n        {\n            \"query\": \"Brad Pitt underground fighting anarchist philosophy\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"550\"\n            ],\n            \"latency_ms\": 38.12504999950761\n        },\n        {\n            \"query\": \"Meryl Streep demanding powerful fashion magazine editor\",\n            \"query_type\": \"actor_director\",\n            \"reciprocal_rank\": 0,\n            \"first_relevant_rank\": null,\n            \"retrieved_ids\": [],\n            \"relevant_ids\": [\n                \"209112\"\n            ],\n            \"latency_ms\": 49.88694400526583\n        }\n    ],\n    \"zero_result_count\": 41,\n    \"avg_latency_ms\": 40.830244635311296,\n    \"mode\": \"vector\",\n    \"timestamp\": \"2026-09-27T20:44:41.733521+00:00\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Eval",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/eval/run?mode=vector",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "eval",
+            "run"
+          ],
+          "query": [
+            {
+              "key": "mode",
+              "value": "vector"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

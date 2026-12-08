@@ -39,7 +39,7 @@ async def keyword_search(
     # Add filters
     if filters:
         if "genre" in filters:
-            search_body["query"]["bool"]["filter"].append({"term": {"genres.keyword": filters["genre"]}})
+            search_body["query"]["bool"]["filter"].append({"term": {"genres": filters["genre"]}})
         if "year_from" in filters:
             search_body["query"]["bool"]["filter"].append({"range": {"year": {"gte": filters["year_from"]}}})
         if "year_to" in filters:

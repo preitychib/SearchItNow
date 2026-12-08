@@ -59,6 +59,14 @@ class EvalResult:
         The search mode used (e.g. "keyword", "vector", "hybrid").
     timestamp:
         ISO-8601 UTC timestamp of when the evaluation run completed.
+    corpus_profile:
+        Corpus slice the golden set targets (``local_5k`` or ``full``).
+    golden_path:
+        Path to the golden JSON file used for this run.
+    index_limit:
+        Row cap used when building the ``local_5k`` slice; ``None`` for full corpus.
+    query_count:
+        Number of queries evaluated (equals len(per_query_results)).
     """
 
     mrr_at_10: float
@@ -67,6 +75,10 @@ class EvalResult:
     avg_latency_ms: float
     mode: str
     timestamp: str
+    corpus_profile: str = "full"
+    golden_path: str = ""
+    index_limit: Optional[int] = None
+    query_count: int = 0
 
 
 def reciprocal_rank(
@@ -168,6 +180,8 @@ async def run_eval(
     golden_path: str,
     mode: str = "keyword",
     k: int = 10,
+    corpus_profile: str = "full",
+    index_limit: Optional[int] = None,
 ) -> EvalResult:
     """Run MRR@K evaluation against a golden query set.
 
@@ -256,4 +270,8 @@ async def run_eval(
         avg_latency_ms=avg_latency_ms,
         mode=mode,
         timestamp=datetime.now(timezone.utc).isoformat(),
+        corpus_profile=corpus_profile,
+        golden_path=golden_path,
+        index_limit=index_limit,
+        query_count=len(per_query_results),
     )

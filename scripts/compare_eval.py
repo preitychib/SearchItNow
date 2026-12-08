@@ -6,6 +6,7 @@ prints a per-query three-way comparison table plus an aggregate footer, saves
 hybrid results to app/eval/results/, and offers to update PHASES.md.
 """
 
+import argparse
 import asyncio
 import dataclasses
 import json
@@ -22,16 +23,45 @@ from rich import box
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from app.eval.mrr import run_eval, EvalResult
+from app.config import settings
+from app.eval.corpus_profile import (
+    CorpusProfile,
+    golden_path_for_profile,
+    index_limit_for_profile,
+    resolve_profile,
+)
+from app.eval.mrr import run_eval, EvalResult, QueryEvalResult
 from app.search.bm25 import keyword_search
 from app.search.hybrid import hybrid_search
 from app.search.vector import vector_search
-
-GOLDEN_PATH = Path("app/eval/golden.json")
 RESULTS_DIR = Path("app/eval/results")
 PHASES_PATH = Path("PHASES.md")
 
 console = Console()
+
+
+def _eval_run_kwargs(profile: CorpusProfile) -> dict[str, object]:
+    golden_path = golden_path_for_profile(profile)
+    return {
+        "golden_path": str(golden_path),
+        "corpus_profile": profile,
+        "index_limit": index_limit_for_profile(profile),
+    }
+
+
+def _eval_from_payload(payload: dict[str, Any]) -> EvalResult:
+    return EvalResult(
+        mrr_at_10=payload["mrr_at_10"],
+        per_query_results=[QueryEvalResult(**r) for r in payload["per_query_results"]],
+        zero_result_count=payload["zero_result_count"],
+        avg_latency_ms=payload["avg_latency_ms"],
+        mode=payload["mode"],
+        timestamp=payload["timestamp"],
+        corpus_profile=payload.get("corpus_profile", "full"),
+        golden_path=payload.get("golden_path", ""),
+        index_limit=payload.get("index_limit"),
+        query_count=payload.get("query_count", len(payload["per_query_results"])),
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -268,9 +298,26 @@ def _update_phases(kw_mrr: float, vec_mrr: float, hy_mrr: float) -> None:
 # Entry point
 # ---------------------------------------------------------------------------
 
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Three-way MRR@10 comparison.")
+    parser.add_argument(
+        "--corpus",
+        choices=["local_5k", "full"],
+        default=None,
+        help="Golden set / constraints (default: CORPUS_PROFILE env).",
+    )
+    return parser.parse_args()
+
+
 async def main() -> None:
+    args = _parse_args()
+    profile: CorpusProfile = resolve_profile(args.corpus, settings.corpus_profile)
+    golden_path = golden_path_for_profile(profile)
+    run_meta = _eval_run_kwargs(profile)
+
     console.print(Panel(
-        "[bold cyan]Three-Way Eval: Keyword · Vector · Hybrid[/bold cyan]",
+        "[bold cyan]Three-Way Eval: Keyword · Vector · Hybrid[/bold cyan]\n"
+        f"Corpus: [bold]{profile}[/bold] | Golden: [dim]{golden_path}[/dim]",
         border_style="cyan",
     ))
 
@@ -281,7 +328,7 @@ async def main() -> None:
         console.print(f"[dim]Keyword: loaded from {kw_path.name}[/dim]")
     else:
         console.print("[yellow]No saved keyword result — running keyword eval now…[/yellow]")
-        kw_eval = await run_eval(_kw_adapter, str(GOLDEN_PATH), mode="keyword")
+        kw_eval = await run_eval(_kw_adapter, mode="keyword", **run_meta)
         kw_path = _save(kw_eval, "keyword")
         kw_payload = dataclasses.asdict(kw_eval)
         console.print(f"[dim]Keyword: saved to {kw_path.name}[/dim]")
@@ -292,29 +339,21 @@ async def main() -> None:
         vec_payload, vec_path = vec_loaded
         console.print(f"[dim]Vector: loaded from {vec_path.name}[/dim]")
         # Re-inflate into EvalResult for uniform access
-        from app.eval.mrr import EvalResult as ER, QueryEvalResult as QER
-        vec_result = ER(
-            mrr_at_10=vec_payload["mrr_at_10"],
-            per_query_results=[QER(**r) for r in vec_payload["per_query_results"]],
-            zero_result_count=vec_payload["zero_result_count"],
-            avg_latency_ms=vec_payload["avg_latency_ms"],
-            mode=vec_payload["mode"],
-            timestamp=vec_payload["timestamp"],
-        )
+        vec_result = _eval_from_payload(vec_payload)
     else:
         console.print("[yellow]No saved vector result — running vector eval now…[/yellow]")
-        vec_result = await run_eval(_vec_adapter, str(GOLDEN_PATH), mode="vector")
+        vec_result = await run_eval(_vec_adapter, mode="vector", **run_meta)
         vec_path = _save(vec_result, "vector")
         console.print(f"[dim]Vector: saved to {vec_path.name}[/dim]")
 
     # --- hybrid: always run fresh ---
     console.print("\n[bold]Running hybrid search eval…[/bold]")
-    hy_result = await run_eval(_hybrid_adapter, str(GOLDEN_PATH), mode="hybrid")
+    hy_result = await run_eval(_hybrid_adapter, mode="hybrid", **run_meta)
     hy_path = _save(hy_result, "hybrid")
     console.print(f"[dim]Hybrid: saved to {hy_path.name}[/dim]\n")
 
     # --- per-query table ---
-    golden = json.loads(GOLDEN_PATH.read_text())
+    golden = json.loads(golden_path.read_text())
     kw_rr = _rr_map(kw_payload["per_query_results"])
     vec_rr = _rr_map([dataclasses.asdict(r) for r in vec_result.per_query_results])
     hy_rr = _rr_map([dataclasses.asdict(r) for r in hy_result.per_query_results])

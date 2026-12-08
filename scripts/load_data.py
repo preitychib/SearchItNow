@@ -1,5 +1,3 @@
-import ast
-import json
 import sys
 from pathlib import Path
 
@@ -12,48 +10,7 @@ from tqdm import tqdm
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from app.config import settings
-
-CSV_PATH = Path(__file__).resolve().parent.parent / "data" / "movies_metadata.csv"
-
-
-def is_usable_movie_id(value: object) -> bool:
-    """True when the metadata id can be stored as a movie id."""
-    if value is None:
-        return False
-    text = str(value).strip()
-    if text == "" or text.lower() == "nan":
-        return False
-    try:
-        number = float(text)
-    except ValueError:
-        return False
-    return number.is_integer() and number >= 0
-
-
-def parse_genres(genres_str: object) -> list[str]:
-    """Parse a genres cell into name strings.
-
-    The Kaggle file stores Python literals with single quotes. Fall back to
-    JSON for rows that are already double-quoted JSON.
-    """
-    if not isinstance(genres_str, str):
-        return []
-    try:
-        parsed: object = ast.literal_eval(genres_str)
-    except (ValueError, SyntaxError):
-        try:
-            parsed = json.loads(genres_str)
-        except (json.JSONDecodeError, TypeError):
-            return []
-    if not isinstance(parsed, list):
-        return []
-    names: list[str] = []
-    for item in parsed:
-        if isinstance(item, dict):
-            name = item.get("name")
-            if isinstance(name, str) and name:
-                names.append(name)
-    return names
+from app.ingest.cleaning import CSV_PATH, is_usable_movie_id, parse_genres
 
 
 def load_data() -> None:
@@ -122,9 +79,15 @@ def load_data() -> None:
         es.indices.create(index=index_name, mappings=mappings)
         print(f"Index '{index_name}' created with mappings.")
 
-        # 4. Bulk indexes first 5000 rows, batch size 200
+        # 4. Bulk index per CORPUS_PROFILE / INDEX_LIMIT (None = full cleaned CSV)
         # 5. Progress bar with tqdm
-        documents = df.head(5000).to_dict(orient="records")
+        limit = settings.effective_index_limit
+        if limit is not None:
+            documents = df.head(limit).to_dict(orient="records")
+            print(f"Indexing dev slice: first {limit} cleaned rows (CORPUS_PROFILE={settings.corpus_profile}).")
+        else:
+            documents = df.to_dict(orient="records")
+            print(f"Indexing full cleaned corpus ({len(documents)} rows).")
         batch_size = 200
         indexed_count = 0
 

@@ -1,0 +1,356 @@
+[
+  {
+    "query": "The Fly II",
+    "relevant_ids": [
+      "10344"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'The Fly II' (vote_count=159)."
+  },
+  {
+    "query": "SLC Punk",
+    "relevant_ids": [
+      "6396"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'SLC Punk' (vote_count=93)."
+  },
+  {
+    "query": "Other Voices Other Rooms",
+    "relevant_ids": [
+      "64562"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Other Voices Other Rooms' (vote_count=1)."
+  },
+  {
+    "query": "Gorillas in the Mist",
+    "relevant_ids": [
+      "10130"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Gorillas in the Mist' (vote_count=136)."
+  },
+  {
+    "query": "Cattle Queen of Montana",
+    "relevant_ids": [
+      "121703"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Cattle Queen of Montana' (vote_count=3)."
+  },
+  {
+    "query": "Wag the Dog",
+    "relevant_ids": [
+      "586"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Wag the Dog' (vote_count=273)."
+  },
+  {
+    "query": "Rocky V",
+    "relevant_ids": [
+      "1375"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Rocky V' (vote_count=688)."
+  },
+  {
+    "query": "The Thin Red Line",
+    "relevant_ids": [
+      "8741"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'The Thin Red Line' (vote_count=793)."
+  },
+  {
+    "query": "while the civil war rages between the union and the confederacy, three",
+    "relevant_ids": [
+      "429"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'The Good, the Bad and the Ugly' from overview text."
+  },
+  {
+    "query": "of patton's numerous faults such his temper and habit towards insubordination",
+    "relevant_ids": [
+      "11202"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Patton' from overview text."
+  },
+  {
+    "query": "for a security agency that regulates time travel, must fend for his",
+    "relevant_ids": [
+      "8831"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Timecop' from overview text."
+  },
+  {
+    "query": "finally, crockett and russell journey to texas and the last stand at the alamo",
+    "relevant_ids": [
+      "35115"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Davy Crockett, King of the Wild Frontier' from overview text."
+  },
+  {
+    "query": "doc golightly shows up on the scene, revealing holly's past",
+    "relevant_ids": [
+      "164"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Breakfast at Tiffany's' from overview text."
+  },
+  {
+    "query": "story of lieutenant bligh, whose cruelty leads to a mutiny on his",
+    "relevant_ids": [
+      "2669"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'The Bounty' from overview text."
+  },
+  {
+    "query": "does she go for true love or cheap sex",
+    "relevant_ids": [
+      "35122"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Splendor' from overview text."
+  },
+  {
+    "query": "underpinned by a moral tale about the downside of addiction and corporate",
+    "relevant_ids": [
+      "37716"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Mr Accident' from overview text."
+  },
+  {
+    "query": "it stars susie porter and kelly mcgillis",
+    "relevant_ids": [
+      "47574"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'The Monkey's Mask' from overview text."
+  },
+  {
+    "query": "a footman seduces a count's daughter",
+    "relevant_ids": [
+      "125520"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Miss Julie' from overview text."
+  },
+  {
+    "query": "going to see who can last the longest without going outside",
+    "relevant_ids": [
+      "13915"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Waydowntown' from overview text."
+  },
+  {
+    "query": "armored car",
+    "relevant_ids": [
+      "96",
+      "11258"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'armored car'."
+  },
+  {
+    "query": "slaughter",
+    "relevant_ids": [
+      "4233",
+      "10452"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'slaughter'."
+  },
+  {
+    "query": "binoculars",
+    "relevant_ids": [
+      "30890",
+      "38223",
+      "36536"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'binoculars'."
+  },
+  {
+    "query": "drug use",
+    "relevant_ids": [
+      "11827",
+      "867",
+      "22048"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'drug use'."
+  },
+  {
+    "query": "beauty",
+    "relevant_ids": [
+      "9889",
+      "9374",
+      "10860"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'beauty'."
+  },
+  {
+    "query": "passenger",
+    "relevant_ids": [
+      "813",
+      "339",
+      "3086"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'passenger'."
+  },
+  {
+    "query": "cattleman",
+    "relevant_ids": [
+      "3110",
+      "60285"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'cattleman'."
+  },
+  {
+    "query": "footprint",
+    "relevant_ids": [
+      "10110",
+      "8989"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'footprint'."
+  },
+  {
+    "query": "horror thriller",
+    "relevant_ids": [
+      "10383",
+      "348",
+      "694"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Lost Souls' genres: Horror, Thriller."
+  },
+  {
+    "query": "action drama mystery",
+    "relevant_ids": [
+      "9061",
+      "597",
+      "807"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Just Cause' genres: Action, Drama, Mystery, Thriller."
+  },
+  {
+    "query": "thriller drama crime",
+    "relevant_ids": [
+      "1900",
+      "680",
+      "278"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Traffic' genres: Thriller, Drama, Crime."
+  },
+  {
+    "query": "adventure action thriller",
+    "relevant_ids": [
+      "646",
+      "120",
+      "11"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Dr. No' genres: Adventure, Action, Thriller."
+  },
+  {
+    "query": "comedy drama science fiction",
+    "relevant_ids": [
+      "11285",
+      "13",
+      "105"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Cocoon: The Return' genres: Comedy, Drama, Science Fiction."
+  },
+  {
+    "query": "comedy drama history",
+    "relevant_ids": [
+      "37345",
+      "13",
+      "857"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Princess Caraboo' genres: Comedy, Drama, History, Mystery."
+  },
+  {
+    "query": "action drama war",
+    "relevant_ids": [
+      "14911",
+      "98",
+      "857"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Bat*21' genres: Action, Drama, War."
+  },
+  {
+    "query": "Robert Stevenson grant's children",
+    "relevant_ids": [
+      "34774"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'In Search of the Castaways' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Joseph Losey causes disaster",
+    "relevant_ids": [
+      "26865"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'X: The Unknown' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "John N. Smith firm dallas",
+    "relevant_ids": [
+      "37272"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'A Cool, Dry Place' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Joel Gallen movie genre",
+    "relevant_ids": [
+      "11397"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Not Another Teen Movie' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Sarah Kernochan battle sexes",
+    "relevant_ids": [
+      "19381"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'All I Wanna Do' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Bertrand Tavernier death watch",
+    "relevant_ids": [
+      "3418"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Death Watch' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Allison Anders represented film",
+    "relevant_ids": [
+      "142132"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Sugar Town' using credits.csv + overview descriptors."
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "query": "The Devil's Nightmare",
+    "relevant_ids": [
+      "58218"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'The Devil's Nightmare' (vote_count=8)."
+  },
+  {
+    "query": "Drunken Master",
+    "relevant_ids": [
+      "11230"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Drunken Master' (vote_count=178)."
+  },
+  {
+    "query": "Longhorns",
+    "relevant_ids": [
+      "65345"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Longhorns' (vote_count=13)."
+  },
+  {
+    "query": "The Millionaire",
+    "relevant_ids": [
+      "178927"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'The Millionaire' (vote_count=1)."
+  },
+  {
+    "query": "My Little Chickadee",
+    "relevant_ids": [
+      "29353"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'My Little Chickadee' (vote_count=4)."
+  },
+  {
+    "query": "Jean-Michel Basquiat: The Radiant Child",
+    "relevant_ids": [
+      "51486"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Jean-Michel Basquiat: The Radiant Child' (vote_count=15)."
+  },
+  {
+    "query": "Tarzan the Fearless",
+    "relevant_ids": [
+      "76083"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Tarzan the Fearless' (vote_count=4)."
+  },
+  {
+    "query": "Only Two Can Play",
+    "relevant_ids": [
+      "54723"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Only Two Can Play' (vote_count=10)."
+  },
+  {
+    "query": "The Affairs of Annabel",
+    "relevant_ids": [
+      "104427"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'The Affairs of Annabel' (vote_count=0)."
+  },
+  {
+    "query": "Going Postal",
+    "relevant_ids": [
+      "38626"
+    ],
+    "query_type": "navigational",
+    "notes": "Generated navigational title lookup for 'Going Postal' (vote_count=59)."
+  },
+  {
+    "query": "waking up the day after, she realizes that something is wrong",
+    "relevant_ids": [
+      "23947"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Nasty Old People' from overview text."
+  },
+  {
+    "query": "follows a naive taxi driver (quercia) who is duped by most of",
+    "relevant_ids": [
+      "20221"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'El rey de los huevones' from overview text."
+  },
+  {
+    "query": "the director uses 410 real tweets from an anonymous girl as a",
+    "relevant_ids": [
+      "250312"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Mary Is Happy, Mary Is Happy.' from overview text."
+  },
+  {
+    "query": "the vengeful doctor rises again, seeking the scrolls of life in an",
+    "relevant_ids": [
+      "18250"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Dr. Phibes Rises Again' from overview text."
+  },
+  {
+    "query": "in this movie, maggie lawson plays nancy drew",
+    "relevant_ids": [
+      "109797"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Nancy Drew' from overview text."
+  },
+  {
+    "query": "the ciraulo family lives in the miserable district of palermo called \"zen\"",
+    "relevant_ids": [
+      "121998"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'It Was the Son' from overview text."
+  },
+  {
+    "query": "this is also the most incredible feeling of strength and independence",
+    "relevant_ids": [
+      "74852"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Vertical' from overview text."
+  },
+  {
+    "query": "between sets from his hilarious live stand-up routine, in which he riffs",
+    "relevant_ids": [
+      "17995"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'DysFunktional Family' from overview text."
+  },
+  {
+    "query": "tall, dark, cynical hustler into a series of life-changing encounters in this",
+    "relevant_ids": [
+      "52605"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Strapped' from overview text."
+  },
+  {
+    "query": "forces with a sports consultant to handicap football games for high-rolling gamblers",
+    "relevant_ids": [
+      "9910"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Two for the Money' from overview text."
+  },
+  {
+    "query": "based on elizabeth von arnim's novel, four englishwomen rent an italian villa on holiday",
+    "relevant_ids": [
+      "26561"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'Enchanted April' from overview text."
+  },
+  {
+    "query": "and with gerda's love and support, lili embarks on a groundbreaking journey",
+    "relevant_ids": [
+      "306819"
+    ],
+    "query_type": "exploratory",
+    "notes": "Generated exploratory paraphrase for 'The Danish Girl' from overview text."
+  },
+  {
+    "query": "dojo",
+    "relevant_ids": [
+      "11230",
+      "16530",
+      "110830"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'dojo'."
+  },
+  {
+    "query": "cliff",
+    "relevant_ids": [
+      "12429",
+      "839",
+      "343"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'cliff'."
+  },
+  {
+    "query": "playing piano",
+    "relevant_ids": [
+      "28211",
+      "32872"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'playing piano'."
+  },
+  {
+    "query": "lost world",
+    "relevant_ids": [
+      "1680",
+      "38267",
+      "44592"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'lost world'."
+  },
+  {
+    "query": "support",
+    "relevant_ids": [
+      "2698",
+      "10678",
+      "1988"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'support'."
+  },
+  {
+    "query": "anti social",
+    "relevant_ids": [
+      "41827",
+      "36724"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 2 in-corpus movies share keyword 'anti social'."
+  },
+  {
+    "query": "patriarchy",
+    "relevant_ids": [
+      "1088",
+      "81589",
+      "120972"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'patriarchy'."
+  },
+  {
+    "query": "night train",
+    "relevant_ids": [
+      "31597",
+      "12608",
+      "13792"
+    ],
+    "query_type": "vague",
+    "notes": "Generated vague keyword query; 3 in-corpus movies share keyword 'night train'."
+  },
+  {
+    "query": "drama mystery thriller",
+    "relevant_ids": [
+      "1124",
+      "27205",
+      "155"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'The Prestige' genres: Drama, Mystery, Thriller."
+  },
+  {
+    "query": "comedy drama",
+    "relevant_ids": [
+      "30128",
+      "13",
+      "106646"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'I Hope They Serve Beer in Hell' genres: Comedy, Drama."
+  },
+  {
+    "query": "drama action thriller",
+    "relevant_ids": [
+      "24206",
+      "27205",
+      "155"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Silent Trigger' genres: Drama, Action, Thriller."
+  },
+  {
+    "query": "drama foreign",
+    "relevant_ids": [
+      "73889",
+      "41668",
+      "26422"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'The Day I Was Not Born' genres: Drama, Foreign."
+  },
+  {
+    "query": "thriller drama mystery",
+    "relevant_ids": [
+      "11190",
+      "27205",
+      "155"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'The Return' genres: Thriller, Drama, Mystery."
+  },
+  {
+    "query": "action drama romance",
+    "relevant_ids": [
+      "369834",
+      "155",
+      "49026"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Sethupathi' genres: Action, Drama, Romance."
+  },
+  {
+    "query": "tv movie comedy drama",
+    "relevant_ids": [
+      "43721",
+      "13",
+      "597"
+    ],
+    "query_type": "genre_combo",
+    "notes": "Generated genre combination from 'Margaret' genres: TV Movie, Comedy, Drama, Romance."
+  },
+  {
+    "query": "Roger Donaldson catastrophic nightmare",
+    "relevant_ids": [
+      "9619"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Dante's Peak' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Mwez\u00e9 Ngangura pursuing reasons",
+    "relevant_ids": [
+      "202425"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Life is Rosy' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Lee Galea dared dream",
+    "relevant_ids": [
+      "168022"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Monster Pies' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "K\u014dji Wakamatsu towards catharsis",
+    "relevant_ids": [
+      "111974"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Cycling Chronicles: Landscapes the Boy Saw' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Alfred E. Green accepts position",
+    "relevant_ids": [
+      "188996"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'More Than a Secretary' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Francis Veber move pignon",
+    "relevant_ids": [
+      "21427"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'The Valet' using credits.csv + overview descriptors."
+  },
+  {
+    "query": "Arna Selznick classroom adventure",
+    "relevant_ids": [
+      "153936"
+    ],
+    "query_type": "actor_director",
+    "notes": "Generated director query for 'Back to School with Franklin' using credits.csv + overview descriptors."
+  }
+]
